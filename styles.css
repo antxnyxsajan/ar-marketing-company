@@ -659,9 +659,9 @@ select.form-control {
 
 .videocaption h1 {
   color: #ffffff;
-  font-size: clamp(3.3rem, 8.2vw, 7.2rem);
+  font-size: clamp(2.6rem, 6vw, 5.2rem);
   letter-spacing: -0.04em;
-  line-height: 0.98;
+  line-height: 1.04;
   margin-bottom: 24px;
 }
 
@@ -1958,7 +1958,7 @@ select.form-control {
   }
 
   .videocaption h1 {
-    font-size: clamp(2.6rem, 12vw, 3.6rem);
+    font-size: clamp(2.1rem, 9.5vw, 2.9rem);
     margin-bottom: 16px;
   }
 
