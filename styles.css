@@ -454,52 +454,39 @@ select.form-control {
 .brand-logo {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
-  color: #ffffff;
-  font-family: var(--font-heading);
-  font-weight: 800;
-  font-size: 20px;
-  letter-spacing: -0.03em;
-  line-height: 1.05;
-}
-
-.brand-logo:hover {
-  color: #ffffff;
+  padding: 0;
+  background-color: transparent;
 }
 
 .mainheader.sticky .brand-logo {
-  color: var(--brand-blue);
+  background-color: transparent;
+  padding: 0;
 }
 
-.brand-logo .logo-sub {
+.nav-logo-img {
+  height: 36px;
+  width: auto;
   display: block;
-  font-family: var(--font-body);
-  font-size: 10px;
-  font-weight: 500;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  opacity: 0.85;
-  margin-top: 2px;
+  object-fit: contain;
+  transition: height 0.3s ease;
 }
 
-.brand-mark {
-  width: 44px;
-  height: 44px;
-  border-radius: 10px;
-  background-color: var(--brand-orange);
-  display: grid;
-  place-items: center;
-  color: #ffffff;
-  font-family: var(--font-heading);
-  font-weight: 800;
-  font-size: 19px;
-  letter-spacing: -0.06em;
-  flex-shrink: 0;
-  transition: background-color 0.3s ease;
+.mainheader.sticky .nav-logo-img {
+  height: 32px;
 }
 
-.mainheader.sticky .brand-mark {
-  background-color: var(--brand-blue);
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  padding: 0;
+  background-color: transparent;
+}
+
+.footer-logo img {
+  height: 34px;
+  width: auto;
+  display: block;
+  object-fit: contain;
 }
 
 .navmenu > ul {
@@ -1085,6 +1072,96 @@ select.form-control {
   justify-content: center;
   border: 1px solid rgba(255, 255, 255, 0.12);
   background: rgba(255, 255, 255, 0.04);
+}
+
+/* ==========================================================================
+   5. Services & ARMC Divisions (Clean Blended White Grid)
+   ========================================================================== */
+.services-divisions {
+  padding: 120px 0 110px;
+  border-top: 1px solid var(--border-light);
+}
+
+.divisions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--border-light);
+  border-left: 1px solid var(--border-light);
+}
+
+.division-item {
+  padding: 44px 36px 38px;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-right: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.division-item:hover {
+  position: relative;
+  z-index: 1;
+  background-color: #fafaf6;
+  box-shadow: 0 14px 34px rgba(2, 55, 130, 0.07);
+}
+
+.division-logo-wrap {
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 28px;
+}
+
+.division-logo-wrap img {
+  max-height: 76px;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.division-num {
+  font-family: var(--font-heading);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--brand-orange);
+  margin-bottom: 12px;
+}
+
+.division-item h4 {
+  font-size: clamp(1.35rem, 1.8vw, 1.7rem);
+  color: var(--ink-black);
+  margin-bottom: 12px;
+  line-height: 1.22;
+}
+
+.division-item p {
+  font-size: 15px;
+  line-height: 1.62;
+  color: var(--ink-soft);
+  margin-bottom: 28px;
+  flex-grow: 1;
+}
+
+.division-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 18px;
+  border-top: 1px solid #e7e7df;
+}
+
+.division-tag {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brand-blue);
 }
 
 .product-button {
@@ -1762,7 +1839,7 @@ select.form-control {
     text-align: center;
   }
 
-  .logos-grid {
+  .divisions-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -1932,19 +2009,20 @@ select.form-control {
     min-height: 64px;
   }
 
-  .brand-mark {
-    width: 38px;
-    height: 38px;
-    font-size: 16px;
-  }
-
   .brand-logo {
-    font-size: 17px;
-    gap: 10px;
+    padding: 0;
   }
 
-  .brand-logo .logo-sub {
-    font-size: 9px;
+  .nav-logo-img {
+    height: 28px;
+  }
+
+  .mainheader.sticky .nav-logo-img {
+    height: 26px;
+  }
+
+  .footer-logo img {
+    height: 28px;
   }
 
   /* Hero mobile proportions */
@@ -2121,6 +2199,27 @@ select.form-control {
     margin: 20px 0;
   }
 
+  .services-divisions {
+    padding: 72px 0 64px;
+  }
+
+  .divisions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .division-item {
+    padding: 32px 22px 28px;
+  }
+
+  .division-logo-wrap {
+    height: 64px;
+    margin-bottom: 20px;
+  }
+
+  .division-logo-wrap img {
+    max-height: 58px;
+  }
+
   /* Clientele grid: compact 2-column grid on mobile */
   .hm-logosliderrow {
     padding-bottom: 80px;
@@ -2131,7 +2230,7 @@ select.form-control {
     margin-bottom: 36px;
   }
 
-  .logos-grid {
+  .divisions-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 

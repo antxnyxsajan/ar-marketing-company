@@ -7,6 +7,7 @@
   <title>AR Marketing Company — Waste, Energy &amp; Scrap Management Solutions</title>
   <meta name="description"
     content="AR Marketing Company specializes in Waste, Energy &amp; Scrap management solutions. Striving for a better, Sustainable India with STP, ETP, biogas, incinerators, scrap recovery, solar, and CNG systems.">
+  <link rel="icon" type="image/png" href="assets/armc-logo.png">
 
   <!-- Exact Typography from Reference Theme -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,11 +28,7 @@
     <div class="container-xl">
       <div class="navigatemain">
         <a href="#home" class="brand-logo" aria-label="AR Marketing Company Home">
-          <span class="brand-mark">AR</span>
-          <span>
-            AR Marketing
-            <span class="logo-sub">Company</span>
-          </span>
+          <img src="assets/armc-logo.png" alt="ARMC - AR Marketing Company" class="nav-logo-img">
         </a>
 
         <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
@@ -233,9 +230,9 @@
     </section>
 
     <!-- ====================================================================
-         5. ALTERNATING CHARCOAL & NAVY SERVICES SLIDER (hm-productsliderrow)
+         5. SERVICES & ARMC DIVISIONS (Clean Blended White Grid)
          ==================================================================== -->
-    <section id="services" class="hm-productsliderrow">
+    <section id="services" class="services-divisions theme-bg">
       <div class="container-xl">
         <div class="slider-header-row reveal">
           <div>
@@ -243,192 +240,106 @@
             <h2 class="fs70">Solutions engineered for a Sustainable India</h2>
           </div>
           <div>
-            <p>
-              Explore our complete portfolio across Waste Management Solutions, Scrap Management, and Energy Solutions
-              tailored for industrial and commercial needs.
+            <p class="fs24">
+              Explore our complete portfolio across Waste Management Solutions, Scrap Management, and Energy Solutions — delivered through six specialized ARMC divisions.
             </p>
-            <div class="slider-controls">
-              <button type="button" class="circle-nav-btn" id="slidePrev" aria-label="Previous service">
-                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                  <path d="M11 4L6 9L11 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round" />
-                </svg>
-              </button>
-              <button type="button" class="circle-nav-btn" id="slideNext" aria-label="Next service">
-                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                  <path d="M7 4L12 9L7 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round" />
-                </svg>
-              </button>
-            </div>
           </div>
         </div>
-      </div>
 
-      <div class="services-track-outer" id="servicesTrackOuter">
-        <div class="services-track">
+        <div class="divisions-grid reveal">
 
-          <!-- Card 1 (Charcoal) -->
-          <article class="productslider-box">
-            <div>
-              <div class="card-num">01 / WASTE MANAGEMENT</div>
-              <h4>Sewage &amp; Effluent Treatment</h4>
-              <p>Comprehensive Sewage Treatment Plants (STP) and Effluent Treatment Plants (ETP) designed for safe water
-                recycling, discharge compliance, and efficiency.</p>
+          <article class="division-item">
+            <div class="division-logo-wrap">
+              <img src="assets/card-water.png" alt="ARMC Water Treatment">
             </div>
-            <div class="card-visual-graphic" aria-hidden="true">
-              <svg width="110" height="84" viewBox="0 0 110 84" fill="none">
-                <path d="M55 12C55 12 28 42 28 56C28 70.9 40.1 80 55 80C69.9 80 82 70.9 82 56C82 42 55 12 55 12Z"
-                  stroke="#F39110" stroke-width="2.5" />
-                <path d="M40 56C40 64.3 46.7 70 55 70" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="2"
-                  stroke-linecap="round" />
-              </svg>
-            </div>
-            <div class="product-button">
-              <span class="card-tag">STP &bull; ETP</span>
-              <button type="button" class="btn-theme-3" data-open-inquiry data-service="Sewage & Effluent Treatment"
-                aria-label="Inquire about Sewage and Effluent Treatment">
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                  <path d="M3 13L13 3M13 3H5M13 3V11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-                    stroke-linejoin="round" />
-                </svg>
+            <div class="division-num">01 / WASTE MANAGEMENT</div>
+            <h4>Sewage &amp; Effluent Treatment</h4>
+            <p>Comprehensive Sewage Treatment Plants (STP) and Effluent Treatment Plants (ETP) designed for safe water recycling, discharge compliance, and efficiency.</p>
+            <div class="division-footer">
+              <span class="division-tag">STP &bull; ETP</span>
+              <button type="button" class="btn-line" data-open-inquiry data-service="Sewage & Effluent Treatment">
+                Inquire
+                <svg width="11" height="11" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 12L12 2M12 2H4M12 2V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </button>
             </div>
           </article>
 
-          <!-- Card 2 (Navy) -->
-          <article class="productslider-box">
-            <div>
-              <div class="card-num">02 / WASTE MANAGEMENT</div>
-              <h4>Biogas Plants &amp; Biobins</h4>
-              <p>Convert organic waste into clean energy and nutrient-rich compost using reliable biogas plants and
-                compact, hygienic biobin systems.</p>
+          <article class="division-item">
+            <div class="division-logo-wrap">
+              <img src="assets/card-waste.png" alt="ARMC Waste Management">
             </div>
-            <div class="card-visual-graphic" aria-hidden="true">
-              <svg width="110" height="84" viewBox="0 0 110 84" fill="none">
-                <circle cx="55" cy="42" r="28" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="2" />
-                <path d="M55 20C64 30 68 38 68 46C68 53.2 62.2 59 55 59C47.8 59 42 53.2 42 46C42 38 46 30 55 20Z"
-                  stroke="#F39110" stroke-width="2.5" />
-              </svg>
-            </div>
-            <div class="product-button">
-              <span class="card-tag">Organic Waste</span>
-              <button type="button" class="btn-theme-3" data-open-inquiry data-service="Biogas Plants & Biobins"
-                aria-label="Inquire about Biogas Plants and Biobins">
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                  <path d="M3 13L13 3M13 3H5M13 3V11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-                    stroke-linejoin="round" />
-                </svg>
+            <div class="division-num">02 / WASTE MANAGEMENT</div>
+            <h4>Biogas Plants &amp; Biobins</h4>
+            <p>Convert organic waste into clean energy and nutrient-rich compost using reliable biogas plants and compact, hygienic biobin systems.</p>
+            <div class="division-footer">
+              <span class="division-tag">Organic Waste</span>
+              <button type="button" class="btn-line" data-open-inquiry data-service="Biogas Plants & Biobins">
+                Inquire
+                <svg width="11" height="11" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 12L12 2M12 2H4M12 2V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </button>
             </div>
           </article>
 
-          <!-- Card 3 (Charcoal) -->
-          <article class="productslider-box">
-            <div>
-              <div class="card-num">03 / WASTE MANAGEMENT</div>
-              <h4>Incinerators, Odour &amp; Maintenance</h4>
-              <p>Safe thermal incinerators, effective odour treatment systems, and scheduled preventive maintenance to
-                keep waste facilities spotless and reliable.</p>
+          <article class="division-item">
+            <div class="division-logo-wrap">
+              <img src="assets/card-incin.png" alt="ARMC Incinerators">
             </div>
-            <div class="card-visual-graphic" aria-hidden="true">
-              <svg width="112" height="80" viewBox="0 0 112 80" fill="none">
-                <rect x="20" y="28" width="72" height="38" rx="4" stroke="#FFFFFF" stroke-opacity="0.5"
-                  stroke-width="2" />
-                <path d="M36 28V16M56 28V10M76 28V18" stroke="#F39110" stroke-width="2.5" stroke-linecap="round" />
-                <line x1="34" y1="47" x2="78" y2="47" stroke="#F39110" stroke-width="2" />
-              </svg>
-            </div>
-            <div class="product-button">
-              <span class="card-tag">Treatment &amp; AMC</span>
-              <button type="button" class="btn-theme-3" data-open-inquiry
-                data-service="Incinerators, Odour Treatment & Maintenance"
-                aria-label="Inquire about Incinerators and Maintenance">
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                  <path d="M3 13L13 3M13 3H5M13 3V11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-                    stroke-linejoin="round" />
-                </svg>
+            <div class="division-num">03 / WASTE MANAGEMENT</div>
+            <h4>Incinerators, Odour &amp; Maintenance</h4>
+            <p>Safe thermal incinerators, effective odour treatment systems, and scheduled preventive maintenance to keep waste facilities spotless and reliable.</p>
+            <div class="division-footer">
+              <span class="division-tag">Treatment &amp; AMC</span>
+              <button type="button" class="btn-line" data-open-inquiry data-service="Incinerators, Odour Treatment & Maintenance">
+                Inquire
+                <svg width="11" height="11" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 12L12 2M12 2H4M12 2V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </button>
             </div>
           </article>
 
-          <!-- Card 4 (Navy) -->
-          <article class="productslider-box">
-            <div>
-              <div class="card-num">04 / SCRAP MANAGEMENT</div>
-              <h4>Metal, Plastic &amp; C&amp;D Debris</h4>
-              <p>Organized collection, segregation, and responsible recovery of metal scraps, plastic waste, and
-                construction &amp; demolition (C&amp;D) debris.</p>
+          <article class="division-item">
+            <div class="division-logo-wrap">
+              <img src="assets/card-scraps.png" alt="ARMC Scraps">
             </div>
-            <div class="card-visual-graphic" aria-hidden="true">
-              <svg width="110" height="84" viewBox="0 0 110 84" fill="none">
-                <polygon points="55,14 86,66 24,66" stroke="#F39110" stroke-width="2.5" stroke-linejoin="round" />
-                <polygon points="55,30 70,58 40,58" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2"
-                  stroke-linejoin="round" />
-              </svg>
-            </div>
-            <div class="product-button">
-              <span class="card-tag">Circular Recovery</span>
-              <button type="button" class="btn-theme-3" data-open-inquiry
-                data-service="Scrap Management (Metal, Plastic & C&D Debris)"
-                aria-label="Inquire about Scrap Management">
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                  <path d="M3 13L13 3M13 3H5M13 3V11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-                    stroke-linejoin="round" />
-                </svg>
+            <div class="division-num">04 / SCRAP MANAGEMENT</div>
+            <h4>Metal, Plastic &amp; C&amp;D Debris</h4>
+            <p>Organized collection, segregation, and responsible recovery of metal scraps, plastic waste, and construction &amp; demolition (C&amp;D) debris.</p>
+            <div class="division-footer">
+              <span class="division-tag">Circular Recovery</span>
+              <button type="button" class="btn-line" data-open-inquiry data-service="Scrap Management (Metal, Plastic & C&D Debris)">
+                Inquire
+                <svg width="11" height="11" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 12L12 2M12 2H4M12 2V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </button>
             </div>
           </article>
 
-          <!-- Card 5 (Charcoal) -->
-          <article class="productslider-box">
-            <div>
-              <div class="card-num">05 / ENERGY SOLUTIONS</div>
-              <h4>Solar Energy Systems</h4>
-              <p>Scalable solar energy systems designed to harness renewable power, reduce electricity expenses, and
-                lower your carbon footprint.</p>
+          <article class="division-item">
+            <div class="division-logo-wrap">
+              <img src="assets/card-solar.png" alt="ARMC Solar">
             </div>
-            <div class="card-visual-graphic" aria-hidden="true">
-              <svg width="110" height="84" viewBox="0 0 110 84" fill="none">
-                <circle cx="55" cy="42" r="15" stroke="#F39110" stroke-width="2.5" />
-                <path d="M55 12V20M55 64V72M25 42H33M77 42H85M34 21L40 27M70 57L76 63M76 21L70 27M40 57L34 63"
-                  stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="2.2" stroke-linecap="round" />
-              </svg>
-            </div>
-            <div class="product-button">
-              <span class="card-tag">Renewable Power</span>
-              <button type="button" class="btn-theme-3" data-open-inquiry data-service="Solar Energy Systems"
-                aria-label="Inquire about Solar Energy Systems">
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                  <path d="M3 13L13 3M13 3H5M13 3V11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-                    stroke-linejoin="round" />
-                </svg>
+            <div class="division-num">05 / ENERGY SOLUTIONS</div>
+            <h4>Solar Energy Systems</h4>
+            <p>Scalable solar energy systems designed to harness renewable power, reduce electricity expenses, and lower your carbon footprint.</p>
+            <div class="division-footer">
+              <span class="division-tag">Renewable Power</span>
+              <button type="button" class="btn-line" data-open-inquiry data-service="Solar Energy Systems">
+                Inquire
+                <svg width="11" height="11" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 12L12 2M12 2H4M12 2V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </button>
             </div>
           </article>
 
-          <!-- Card 6 (Navy) -->
-          <article class="productslider-box">
-            <div>
-              <div class="card-num">06 / ENERGY SOLUTIONS</div>
-              <h4>CNG Solutions</h4>
-              <p>Cleaner, cost-effective CNG solutions that help industrial and commercial setups transition smoothly
-                away from high-emission fuels.</p>
+          <article class="division-item">
+            <div class="division-logo-wrap">
+              <img src="assets/card-energy.png" alt="ARMC Energy">
             </div>
-            <div class="card-visual-graphic" aria-hidden="true">
-              <svg width="110" height="84" viewBox="0 0 110 84" fill="none">
-                <path d="M60 12L34 46H54L48 72L76 38H56L60 12Z" stroke="#F39110" stroke-width="2.5"
-                  stroke-linejoin="round" />
-              </svg>
-            </div>
-            <div class="product-button">
-              <span class="card-tag">Clean Fuel</span>
-              <button type="button" class="btn-theme-3" data-open-inquiry data-service="CNG Solutions"
-                aria-label="Inquire about CNG Solutions">
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                  <path d="M3 13L13 3M13 3H5M13 3V11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-                    stroke-linejoin="round" />
-                </svg>
+            <div class="division-num">06 / ENERGY SOLUTIONS</div>
+            <h4>CNG Solutions</h4>
+            <p>Cleaner, cost-effective CNG solutions that help industrial and commercial setups transition smoothly away from high-emission fuels.</p>
+            <div class="division-footer">
+              <span class="division-tag">Clean Fuel</span>
+              <button type="button" class="btn-line" data-open-inquiry data-service="CNG Solutions">
+                Inquire
+                <svg width="11" height="11" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 12L12 2M12 2H4M12 2V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </button>
             </div>
           </article>
@@ -815,6 +726,10 @@
       </div>
 
       <div class="footer-middle">
+        <a href="#home" class="footer-logo" aria-label="AR Marketing Company Home">
+          <img src="assets/armc-logo.png" alt="ARMC - AR Marketing Company">
+        </a>
+
         <div class="footer-middle-menu">
           <ul>
             <li><a href="#about">About</a></li>
