@@ -47,7 +47,7 @@ html,
 body {
   margin: 0;
   padding: 0;
-  overflow-x: hidden;
+  overflow-x: clip;
   background-color: var(--bg-cream);
   color: var(--ink-body);
   font-family: var(--font-body);
@@ -644,6 +644,17 @@ select.form-control {
   color: #ffffff;
 }
 
+.hero-eyebrow {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: clamp(0.85rem, 1.15vw, 1.05rem);
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--brand-orange);
+  margin-bottom: 14px;
+}
+
 .videocaption h1 {
   color: #ffffff;
   font-size: clamp(2.6rem, 6vw, 5.2rem);
@@ -791,13 +802,14 @@ select.form-control {
 
 .sticky-circle-stage {
   position: relative;
-  height: 115vh;
+  height: 220vh;
 }
 
 .fixedsectionimg {
   position: sticky;
   top: 0;
   height: 100vh;
+  height: 100svh;
   width: 100%;
   display: flex;
   justify-content: center;
@@ -841,6 +853,7 @@ select.form-control {
   backdrop-filter: blur(8px);
   padding: 34px;
   border-left: 4px solid var(--brand-orange);
+  will-change: opacity, transform;
 }
 
 .circle-copy-right {
@@ -851,6 +864,7 @@ select.form-control {
   backdrop-filter: blur(8px);
   padding: 34px;
   border-right: 4px solid var(--brand-orange);
+  will-change: opacity, transform;
 }
 
 .sticky-circle-overlay-text h3 {

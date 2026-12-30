@@ -52,28 +52,52 @@ document.addEventListener("DOMContentLoaded", () => {
     link.addEventListener("click", closeNav);
   });
 
-  // 3. Signature Scroll-Expanding Circle Clip-Path Reveal
+  // 3. Signature Scroll-Locked Circle Clip-Path Reveal
   const circleStage = document.getElementById("circleStage");
   const circleClip = document.getElementById("circleClip");
+  const copyLeft = circleStage?.querySelector(".circle-copy-left");
+  const copyRight = circleStage?.querySelector(".circle-copy-right");
 
   if (circleStage && circleClip) {
     let ticking = false;
     const updateCircleClip = () => {
       if (window.innerWidth <= 767) {
         circleClip.style.clipPath = "none";
+        if (copyLeft) {
+          copyLeft.style.opacity = "1";
+          copyLeft.style.transform = "none";
+        }
+        if (copyRight) {
+          copyRight.style.opacity = "1";
+          copyRight.style.transform = "none";
+        }
         ticking = false;
         return;
       }
       const rect = circleStage.getBoundingClientRect();
       const stageHeight = circleStage.offsetHeight - window.innerHeight;
       if (stageHeight <= 0) {
-        circleClip.style.clipPath = "circle(100% at 50% 50%)";
+        circleClip.style.clipPath = "circle(108% at 50% 50%)";
         ticking = false;
         return;
       }
+      // Progress across the locked sticky scroll stage: 0 (pinned start) -> 1 (release)
       const progress = Math.min(1, Math.max(0, -rect.top / stageHeight));
-      const radius = 22 + progress * 82; // 22% -> 104%
+      // Expand circle to full screen during 0..0.82, then hold full-screen 0.82..1.0 before unlocking
+      const circleProgress = Math.min(1, progress / 0.82);
+      const radius = 18 + circleProgress * 90; // 18% -> 108%
       circleClip.style.clipPath = `circle(${radius.toFixed(2)}% at 50% 50%)`;
+
+      // Reveal overlay cards smoothly as the circle opens past 28%
+      const textProgress = Math.min(1, Math.max(0, (circleProgress - 0.28) / 0.45));
+      if (copyLeft) {
+        copyLeft.style.opacity = textProgress.toFixed(3);
+        copyLeft.style.transform = `translateY(${((1 - textProgress) * 28).toFixed(1)}px)`;
+      }
+      if (copyRight) {
+        copyRight.style.opacity = textProgress.toFixed(3);
+        copyRight.style.transform = `translateY(${((1 - textProgress) * 28).toFixed(1)}px)`;
+      }
       ticking = false;
     };
 
